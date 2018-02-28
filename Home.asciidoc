@@ -1,0 +1,1 @@
+Welcome to the testing wiki! These are some coded files we had created in class while learning major components within the course. The objective is to improve these codes and correct any errors found so that these codes can run perfectly without any error.
